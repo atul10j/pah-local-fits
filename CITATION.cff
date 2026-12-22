@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these details."
+type: software
+title: "pah-local-fits: Local fits of the 3.3/3.4 and 16.4 micron PAH features"
+version: 0.1.0
+authors:
+  - given-names: Atul Kumar
+    family-names: Singh
+    affiliation: Deen Dayal Upadhayaya Gorakhpur University
+    orcid: https://orcid.org/0000-0003-2196-5752
+abstract: "Fits the 3.3 and 3.4 micron PAH features and the 16.4 micron feature over short wavelength ranges, with Monte Carlo errors and tests of the continuum choice."
+keywords:
+  - astronomy
+  - JWST
+  - PAH
+  - infrared spectroscopy
+license: MIT
+repository-code: https://github.com/atul10j/pah-local-fits
+url: https://pypi.org/project/pah-local-fits/
