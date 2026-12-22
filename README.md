@@ -8,26 +8,26 @@ Local fits of two groups of PAH features in infrared spectra, with Monte Carlo e
 A fit over a short range does not depend on a model of the full spectrum, so it is a simple check on the results of global
 decomposition codes.
 
-![Fit of a synthetic 3 µm spectrum](example_3um.png)
+![Fit of a synthetic 3 µm spectrum](https://raw.githubusercontent.com/atul10j/pah-local-fits/main/example_3um.png)
 
 ## Install
 
 Python 3.9 or later:
 
 ```
-pip install -r requirements.txt
+pip install pah-local-fits
 ```
 
 ## Use
 
 ```
-python pah_local_fits.py 3um spectrum.dat --z 0.005 --plot fit_3um.png
-python pah_local_fits.py 16um spectrum.dat --z 0.005 --max-wave 17.9 --plot fit_16um.png
+pah-local-fits 3um spectrum.dat --z 0.005 --plot fit_3um.png
+pah-local-fits 16um spectrum.dat --z 0.005 --max-wave 17.9 --plot fit_16um.png
 ```
 
 The input has two columns: observed wavelength (µm) and flux density (Jy). Fluxes are printed in W m⁻².
 
-`python example.py` fits two synthetic spectra with known input.
+In a copy of this repository, `python example.py` fits two synthetic spectra with known input.
 
 ## Method
 
@@ -46,10 +46,16 @@ Fluxes are not corrected for extinction.
 ## Tests
 
 ```
-pip install pytest
+git clone https://github.com/atul10j/pah-local-fits.git
+cd pah-local-fits
+pip install -e ".[test]"
 pytest
 ```
 
 ## Author
 
 Atul Kumar Singh
+
+## License
+
+MIT, see `LICENSE`.
